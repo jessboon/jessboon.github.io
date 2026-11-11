@@ -14,8 +14,8 @@
 ## Career
 
 - [Stealth startup (August 2026 - now)](https://jessboonekamp.com/career/stealth-startup/): Founding engineer building software to optimise operations through proactive embedded compute.
-- [San Francisco AI award (May 2026)](https://jessboonekamp.com/career/san-francisco-ai-award/): Won a Top AI Initiatives award at McKinsey & Company; the reward was a Stanford HAI conference with elite AI tech leaders.
 - [Dad (29th June 2026)](https://jessboonekamp.com/career/dad/): The most important role.
+- [Top AI Implementations Award from McKinsey (February 2026)](https://jessboonekamp.com/career/top-ai-implementations-award/): Won a Top AI Implementations Award at McKinsey & Company; the reward was a Stanford Go & Learn program with elite AI tech leaders.
 - [McKinsey & Company (Aug 2022 – Aug 2026)](https://jessboonekamp.com/career/mckinsey/): Senior Software Engineer, four years shipping seven production systems — software engineer to senior across AI-optimised analytics. Engagements:
   - [Marketing platform deployment](https://jessboonekamp.com/career/mckinsey/marketing-platform-deployment/) (2025 H2, Lead Software Engineer): Adapting and deploying a marketing platform across acquisition, financing, and performance.
   - [Financial crime: graph analysis platform](https://jessboonekamp.com/career/mckinsey/financial-crime-graph-analysis/) (2025 H1, Lead Software Engineer): Complex graph analysis of people networks across a major Australian bank — −33% analysis time for red-flagged customers.

@@ -4,5 +4,7 @@ layout: layout.njk
 <article>
 <p class="date"><a href="/career/mckinsey/">← McKinsey engagements</a></p>
 <h1>{{ title }}</h1>
+{% if role %}<p class="intro">{{ role }}</p>{% endif %}
+{% if stack %}{% techIcons stack %}{% endif %}
 {{ content | safe }}
 </article>

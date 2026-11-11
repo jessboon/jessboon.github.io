@@ -3,13 +3,17 @@ layout: engagement.njk
 title: "Digital fitness: affiliate signup & churn"
 description: "New affiliate signup and churn-reduction stack for a leading digital fitness media player, cutting member signup churn by 6%."
 permalink: /career/mckinsey/digital-fitness-affiliates/
+role: "Software Engineer · 2022 H2"
+stack:
+  - aws
+  - lambda
+  - dynamodb
+  - redis
+  - nodejs
+  - python
 ---
 
 Hit the ground running within McKinsey as a junior engineer with a leading digital fitness media player.
-
-**Role:** Software Engineer · 2022 H2
-
-**Stack:** AWS, Lambda, DynamoDB, Redis, Node, Python
 
 **Goal:** Build a new stack, interface, and approach to affiliate/code-based signups — ensuring we accept and manage the affiliate market through branding, tailoring, correlation of signups to affiliates, and storing respective metadata around each interaction.
 

@@ -3,13 +3,21 @@ layout: engagement.njk
 title: "Maude Analytics for Pharmaceuticals"
 description: "Tech lead on an FDA report analysis platform for pharmaceutical manufacturers — 23% faster product issue analysis via embeddings and async workflows."
 permalink: /career/mckinsey/maude-analytics/
+role: "Tech Lead · 2024 H2"
+stack:
+  - python
+  - ecs
+  - rds
+  - postgresql
+  - redis
+  - celery
+  - openai
+  - react
+  - nodejs
+  - typescript
 ---
 
 Technical lead on a platform for pharmaceutical report analysis using [public FDA datasets](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfmaude/search.cfm).
-
-**Role:** Tech Lead · 2024 H2
-
-**Stack:** Python, AWS ECS, AWS RDS PostgreSQL, Redis, Celery, OpenAI, React, Node.js, TypeScript
 
 **Goal:** Build a platform for onboarded pharmaceutical manufacturers to deeply analyse problem and patient reports across a wide range of scopes.
 

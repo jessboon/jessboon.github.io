@@ -3,13 +3,17 @@ layout: engagement.njk
 title: "Aluminium digital twin"
 description: "Digital twin supply-chain optimisation for a large Emirates aluminium producer: VM orchestration around Simio, async simulation execution, observability, and Azure CI/CD."
 permalink: /career/mckinsey/aluminium-digital-twin/
+role: "Software Engineer · 2023 H1"
+stack:
+  - csharp
+  - dotnet
+  - simio
+  - sql-server
+  - redis
+  - blob
 ---
 
 Long-term engagement with a large aluminium producer in the Emirates.
-
-**Role:** Software Engineer · 2023 H1
-
-**Stack:** C#, ASP.NET, Simio, SQL, Redis, Blob Storage
 
 **Goal:** Deployment of a large Simio-based digital twin optimising supply-chain constraints across the value chain.
 

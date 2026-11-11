@@ -3,13 +3,20 @@ layout: engagement.njk
 title: "Marketing platform deployment"
 description: "Senior engineer adapting, integrating, and deploying a ready-to-deploy marketing platform across acquisition, financing, and performance for a global agency."
 permalink: /career/mckinsey/marketing-platform-deployment/
+role: "Lead Software Engineer · 2025 H2"
+stack:
+  - csharp
+  - dotnet
+  - postgresql
+  - google
+  - instagram
+  - react
+  - openai
+  - foundry
+  - blob
 ---
 
 Senior software engineer leading internal engineering to build out an optimised, complete marketing solution across acquisition, financing, and performance.
-
-**Role:** Lead Software Engineer · 2025 H2
-
-**Stack:** C#, ASP.NET, PostgreSQL, Google, Instagram, React, OpenAI, Foundry, Blob Storage
 
 **Goal:** Deployment, integrations, and adaptations of a ready-to-deploy marketing platform.
 

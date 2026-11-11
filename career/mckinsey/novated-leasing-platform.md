@@ -3,13 +3,19 @@ layout: engagement.njk
 title: "Novated leasing consumer platform"
 description: "Senior II engineer delivering a consumer-facing novated leasing platform in 6 weeks — search across 200 vehicle properties, Catch-E integration, +12% lead conversion."
 permalink: /career/mckinsey/novated-leasing-platform/
+role: "Senior II Software Engineer · 2023 H2"
+stack:
+  - azure
+  - cognitive-search
+  - postgresql
+  - catch-e
+  - nodejs
+  - python
+  - react
+  - salesforce
 ---
 
 Led the development and design of a new consumer-facing novated leasing advertisement, browse, search, and purchase platform.
-
-**Role:** Senior II Software Engineer · 2023 H2
-
-**Stack:** Azure, Cognitive Search, PostgreSQL, Catch-E, Node, Python, React, Salesforce
 
 **Goal:** Design, build, and deploy a new customer-facing platform.
 

@@ -3,13 +3,21 @@ layout: engagement.njk
 title: "Sherlock"
 description: "Lead engineer on a large-dataset theme extraction platform using data science and ML, reducing customer review analysis time by 35%."
 permalink: /career/mckinsey/sherlock/
+role: "Lead Software Engineer · 2024 H1"
+stack:
+  - python
+  - ecs
+  - rds
+  - postgresql
+  - redis
+  - celery
+  - openai
+  - react
+  - nodejs
+  - typescript
 ---
 
 Lead software engineer on a platform for large-dataset theme extraction using a variety of data science and ML techniques.
-
-**Role:** Lead Software Engineer · 2024 H1
-
-**Stack:** Python, AWS ECS, AWS RDS PostgreSQL, Redis, Celery, OpenAI, React, Node.js, TypeScript
 
 **Goal:** Develop a platform for unstructured data analysis to understand themes, their prevalence and references.
 

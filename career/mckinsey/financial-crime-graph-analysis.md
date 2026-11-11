@@ -3,13 +3,21 @@ layout: engagement.njk
 title: "Financial crime: graph analysis platform"
 description: "Lead engineer on a financial crime platform for complex graph analysis of people networks across a major Australian bank — reducing red-flagged customer analysis time by 33%."
 permalink: /career/mckinsey/financial-crime-graph-analysis/
+role: "Lead Software Engineer · 2025 H1"
+stack:
+  - python
+  - celery
+  - aws
+  - nodejs
+  - react
+  - pandas
+  - redis
+  - postgresql
+  - s3
+  - bedrock
 ---
 
 Tech lead for a financial crime platform for complex graph analysis of people networks using a variety of data sources.
-
-**Role:** Lead Software Engineer · 2025 H1
-
-**Stack:** Python, Celery, AWS, NodeJS, React, Pandas, Redis, PostgreSQL, S3, Bedrock
 
 **Goal:** Design and architect a platform for financial analysts to perform deep, horizontal analysis across banking customers and their networks to identify potential cases of fraud, CSE and hundreds of other exploits.
 
